@@ -1,0 +1,12 @@
+# Secret files — NEVER push these
+.env
+ 
+# Auto-generated folders
+chroma_db/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Chat history (optional — remove this line if you want history on HF)
+chat_history.json

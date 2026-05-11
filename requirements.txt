@@ -1,0 +1,8 @@
+streamlit
+google-genai
+sentence-transformers
+chromadb
+pymupdf
+python-dotenv
+requests
+beautifulsoup4
